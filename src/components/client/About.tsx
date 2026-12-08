@@ -9,7 +9,7 @@ import SectionHeader from "@/components/SectionHeader";
 const PERSONAL_INFO = {
   name: "Mahdi Delavar",
   location: "Tabriz, Iran",
-  role: "Frontend Developer",
+  role: "Frontend Engineer",
   experience: "3+ Years",
   stack: "React + TypeScript",
 } as const;
@@ -21,7 +21,7 @@ export default function AboutMe() {
         <SectionHeader
           eyebrow="About"
           title="Frontend Engineering in Practice"
-          subtitle="React and TypeScript for enterprise workflows and maintainable products"
+          subtitle="Enterprise applications, frontend architecture, and product engineering"
         />
 
         <div className="bg-slate-800/40 border border-slate-700/50 rounded-2xl p-6 md:p-8">
@@ -58,25 +58,24 @@ export default function AboutMe() {
 
             <div className="md:col-span-2 space-y-4 text-slate-300 leading-relaxed text-left">
               <p>
-                I&apos;m a frontend developer working mainly with React and
-                TypeScript. Over the past few years, I&apos;ve worked on
-                everything from personal full-stack products to a large,
-                multi-module enterprise ERP.
+                I&apos;m a frontend engineer specializing in enterprise web applications
+                with React and TypeScript. My professional experience includes
+                developing a multi-module ERP, alongside independent full-stack
+                product development.
               </p>
               <p>
-                Most of my professional work has involved turning complex
-                business workflows into maintainable frontend systems:
-                data-heavy interfaces, reusable form and table
-                infrastructure, routed workflows, state management, and
-                shared architecture such as PageShell.
+                My work focuses on translating business requirements into maintainable
+                frontend systems: reusable data tables and forms, workflow-driven
+                interfaces, persistent application state, and shared page
+                architecture.
               </p>
               <p>
-                I usually care as much about the structure behind a feature
-                as the UI itself. I try to understand how the workflow and
-                data actually behave, then build the frontend around that
-                instead of duplicating the same logic for every new page. I
-                also use personal projects to explore full-stack development
-                and product engineering end to end.
+                I approach features by understanding the underlying data, business rules,
+                and constraints before designing the interface. I aim to reduce
+                duplicated logic through reusable abstractions while keeping
+                behavior explicit and maintainable. My hands-on experience with
+                ASP.NET Core and independent products also helps me reason about
+                application development beyond the frontend.
               </p>
             </div>
           </div>
