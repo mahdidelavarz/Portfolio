@@ -4,7 +4,7 @@ import { caseStudies } from "@/lib/case-studies";
 
 export default function CaseStudies() {
   return (
-    <div className="mb-16">
+    <div className="pb-8">
       <SectionHeader eyebrow="Enterprise ERP" title="Engineering Case Studies" subtitle="Real engineering decisions, implementation trade-offs and documented contributions" />
       <div className="mb-6 rounded-2xl border border-slate-700/50 bg-slate-800/40 p-5 md:p-7 text-left">
         <p className="text-sm font-medium text-cyan-400">Professional project · Pump Turbine Co. (Petco)</p>
