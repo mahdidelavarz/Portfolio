@@ -28,7 +28,7 @@ const EXPERIENCES = [
     description:
       "Developing an in-house ERP for a pump and turbine manufacturer, covering sales, engineering, planning, finance and office workflows. Since November 2024, my focus has been building shared frontend infrastructure and complex business interfaces in React and TypeScript.",
     highlights: [
-      "Designed and built PageShell, a typed, metadata-driven CRUD architecture that centralizes page composition, form and table wiring, nested resource navigation, and reusable feature adapters for attachments, signatures and reporting.",
+      "Designed and built PageShell, a typed, metadata-driven CRUD architecture that centralizes page composition, form and table wiring, nested resource navigation, and reusable feature adapters for attachments, signatures and reporting. It reduced code size by 60% and is used by 57 of the ERP's 80 pages.",
       "Built reusable client- and server-side data tables with pagination, sorting, multi-condition filtering, persisted table state, bulk selection, permission-aware actions and responsive layouts.",
       "Engineered a route-synchronized multi-tab workspace with Zustand persistence, temporary and pinned tabs, drag reordering and table-state lifecycle integration.",
       "Developed workflow administration interfaces and an approval inbox, integrating typed request and transition contracts, permission-aware decisions, comments and signature viewing.",
