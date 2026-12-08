@@ -14,7 +14,7 @@ import Education from "@/components/client/Education";
 import ContactMe from "@/components/client/ContactMe";
 
 export const metadata: Metadata = {
-  title: { absolute: "Mahdi Delavar | Frontend Developer" },
+  title: { absolute: "Mahdi Delavar | Frontend Engineer" },
   alternates: {
     canonical: "https://mahdidelavar.ir",
   },
@@ -29,7 +29,7 @@ const structuredData = {
       "@type": "ProfilePage",
       "@id": "https://mahdidelavar.ir/#webpage",
       url: "https://mahdidelavar.ir",
-      name: "Mahdi Delavar | Frontend Developer",
+      name: "Mahdi Delavar | Frontend Engineer",
       isPartOf: { "@id": "https://mahdidelavar.ir/#website" },
       mainEntity: { "@id": PERSON_ID },
       inLanguage: "en-US",
@@ -39,9 +39,9 @@ const structuredData = {
       "@id": PERSON_ID,
       name: "Mahdi Delavar",
       image: "https://mahdidelavar.ir/mahdi-delavar.webp",
-      jobTitle: "Frontend Developer",
+      jobTitle: "Frontend Engineer",
       description:
-        "Frontend Developer building maintainable React and TypeScript systems for enterprise and data-intensive applications.",
+        "Frontend Engineer specializing in enterprise web applications, frontend architecture, and complex business workflows with React and TypeScript.",
       url: "https://mahdidelavar.ir",
       email: "mailto:mdelever77@gmail.com",
       address: {
@@ -68,6 +68,9 @@ const structuredData = {
         "Zustand",
         "React Hook Form",
         "Frontend Architecture",
+        "Enterprise Applications",
+        "Business Workflows",
+        "ASP.NET Core",
         ".NET",
         "SQL Server",
         "PostgreSQL",
