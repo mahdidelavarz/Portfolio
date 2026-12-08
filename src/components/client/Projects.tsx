@@ -198,8 +198,8 @@ export default function Projects() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Projects"
-          title="Featured Projects"
-          subtitle="Products I designed, built and deployed end to end"
+          title="Independent Products"
+          subtitle="Personal and client-facing products spanning planning, productivity, commerce and developer education"
         />
 
         <div
