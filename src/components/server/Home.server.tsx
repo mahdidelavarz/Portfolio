@@ -67,7 +67,7 @@ const Home = memo(function Home({ scrollToSection }: HomeProps) {
 
             {/* Role */}
             <p className="text-xl sm:text-2xl lg:text-3xl font-medium mb-3 bg-gradient-to-r from-cyan-400 via-orange-400 to-purple-500 bg-clip-text text-transparent">
-              Frontend Developer
+              Frontend Engineer
             </p>
 
             <p className="mb-6 sm:mb-8 text-sm sm:text-base text-slate-300">
@@ -76,14 +76,13 @@ const Home = memo(function Home({ scrollToSection }: HomeProps) {
 
             {/* Engineering focus */}
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-slate-100 mb-4 sm:mb-5 max-w-4xl mx-auto leading-tight px-2">
-              Building complex, data-intensive products with React &amp;
-              TypeScript.
+              Engineering frontend systems for complex business applications.
             </h2>
 
             <p className="text-sm sm:text-base lg:text-lg text-slate-400 mb-8 sm:mb-10 max-w-3xl mx-auto leading-relaxed px-2">
-              I build maintainable frontend systems for complex products, with
-              a focus on reusable architecture, data-intensive interfaces, and
-              real business workflows.
+              I specialize in enterprise applications and frontend architecture,
+              building reusable systems for data-intensive interfaces and
+              business workflows with React and TypeScript.
             </p>
 
             {/* Action Buttons - Compact on mobile */}
