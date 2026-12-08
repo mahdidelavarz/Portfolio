@@ -19,14 +19,18 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://mahdidelavar.ir"),
   title: {
-    default: "Mahdi Delavar | Frontend Developer",
+    default: "Mahdi Delavar | Frontend Engineer",
     template: "%s | Mahdi Delavar",
   },
   description:
-    "Frontend Developer building maintainable React and TypeScript systems for enterprise and data-intensive applications.",
+    "Frontend Engineer specializing in enterprise web applications, frontend architecture, and complex business workflows with React and TypeScript.",
   keywords: [
     "Mahdi Delavar",
+    "Frontend Engineer",
     "Frontend Developer",
+    "Enterprise Applications",
+    "Frontend Architecture",
+    "ERP Software",
     "React Developer",
     "Next.js Developer",
     "TypeScript Developer",
@@ -45,9 +49,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://mahdidelavar.ir",
     siteName: "Mahdi Delavar",
-    title: "Mahdi Delavar | Frontend Developer",
+    title: "Mahdi Delavar | Frontend Engineer",
     description:
-      "Frontend Developer building maintainable React and TypeScript systems for enterprise and data-intensive applications.",
+      "Frontend Engineer specializing in enterprise web applications, frontend architecture, and complex business workflows with React and TypeScript.",
   },
   twitter: {
     card: "summary_large_image",
