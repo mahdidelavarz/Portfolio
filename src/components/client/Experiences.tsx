@@ -26,13 +26,13 @@ const EXPERIENCES = [
     color: "from-cyan-500 to-blue-600",
     accentColor: "text-cyan-400",
     description:
-      "In-house ERP for a pump and turbine manufacturer, covering sales, engineering, planning, finance and office workflows. I started on the legacy system and have been building the new React + TypeScript ERP since November 2024.",
+      "Developing an in-house ERP for a pump and turbine manufacturer, covering sales, engineering, planning, finance and office workflows. Since November 2024, my focus has been building shared frontend infrastructure and complex business interfaces in React and TypeScript.",
     highlights: [
-      "Designed and built PageShell, a factory-based page system that removes repeated component wiring and CRUD logic across modules, cutting code size by 60%. It supports plugins such as file upload, digital signature and reporting, plus nested pages with parent context; 57 of the ERP's 80 pages are built on it.",
-      "Designed and built the shared data-table system in client-side and server-side versions: server-side paging, sorting and filtering, multi-condition search, per-table persisted state, bulk actions, permission-aware actions and a responsive mobile card view.",
-      "Built a multi-tab workspace on React Router with temporary and pinned tabs, tab reordering and state that survives reloads, so users can work on several records at once.",
-      "Implemented the workflow system: approval inbox (cartable), signatures, revisions, request rejection and reset to the first step, with transactions handled at each step.",
-      "Codified the ERP's frontend and backend architecture as agent skills and docs, so new modules built with Codex and Claude Code follow the same conventions as the hand-written code.",
+      "Designed and built PageShell, a typed, metadata-driven CRUD architecture that centralizes page composition, form and table wiring, nested resource navigation, and reusable feature adapters for attachments, signatures and reporting. It reduced code size by 60% and is used by 57 of the ERP's 80 pages.",
+      "Built reusable client- and server-side data tables with pagination, sorting, multi-condition filtering, persisted table state, bulk selection, permission-aware actions and responsive layouts.",
+      "Engineered a route-synchronized multi-tab workspace with Zustand persistence, temporary and pinned tabs, drag reordering and table-state lifecycle integration.",
+      "Developed workflow administration interfaces and an approval inbox, integrating typed request and transition contracts, permission-aware decisions, comments and signature viewing.",
+      "Established reusable frontend integrations for contextual file management and report generation, and documented architecture conventions to support consistent module development with AI-assisted tooling.",
     ],
     tags: [
       "React",
@@ -42,7 +42,8 @@ const EXPERIENCES = [
       "React Hook Form",
       "Tailwind CSS 4",
       "RTL UI",
-      ".NET Core (supporting)",
+      "Frontend Architecture",
+      "ASP.NET Core (supporting)",
     ],
   },
   {
@@ -162,8 +163,8 @@ export default function Experiences() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Experience"
-          title="Professional Journey"
-          subtitle="Frontend experience across enterprise ERP and product delivery"
+          title="Professional Experience"
+          subtitle="Enterprise software engineering and client-facing product delivery"
         />
 
         <div

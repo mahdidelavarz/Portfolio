@@ -34,13 +34,14 @@ const SKILL_STACKS: SkillStackMap = {
     color: "from-cyan-500 to-blue-600",
     skills: [
       { name: "React.js", icon: "logos:react" },
+      { name: "JavaScript", icon: "logos:javascript" },
       { name: "TypeScript", icon: "logos:typescript-icon" },
       { name: "Next.js", icon: "logos:nextjs-icon" },
       { name: "Tailwind CSS", icon: "logos:tailwindcss-icon" },
     ],
   },
   state: {
-    title: "State & Data",
+    title: "State, Data & Forms",
     icon: MingcuteServerLine,
     color: "from-violet-500 to-purple-600",
     skills: [
@@ -56,8 +57,11 @@ const SKILL_STACKS: SkillStackMap = {
     color: "from-indigo-500 to-cyan-600",
     skills: [
       { name: "Data-Intensive UI", icon: "mdi:table-large" },
-      { name: "Reusable Architecture", icon: "mdi:layers-triple-outline" },
-      { name: "Routed Workspaces", icon: "mdi:routes" },
+      { name: "Metadata-Driven UI", icon: "mdi:layers-triple-outline" },
+      { name: "Reusable Form Systems", icon: "mdi:form-textbox" },
+      { name: "Workflow Interfaces", icon: "mdi:source-branch" },
+      { name: "Permission-Aware UI", icon: "mdi:shield-check-outline" },
+      { name: "Persistent Routed Workspaces", icon: "mdi:routes" },
       {
         name: "RTL Support",
         icon: "material-symbols:format-textdirection-r-to-l",
@@ -66,27 +70,28 @@ const SKILL_STACKS: SkillStackMap = {
     ],
   },
   supporting: {
-    title: "Supporting Stack",
+    title: "Backend & Integration",
     icon: MingcuteRocketLine,
     color: "from-purple-500 to-pink-600",
     skills: [
-      { name: "Vite", icon: "logos:vitejs" },
       { name: "Axios", icon: "simple-icons:axios" },
+      { name: "ASP.NET Core", icon: "simple-icons:dotnet" },
+      { name: "Entity Framework Core", icon: "simple-icons:dotnet" },
       { name: "Node.js", icon: "logos:nodejs-icon" },
       { name: "Express", icon: "simple-icons:express" },
       { name: "PostgreSQL", icon: "logos:postgresql" },
       { name: "SQL Server", icon: "simple-icons:microsoftsqlserver" },
-      { name: "Docker", icon: "logos:docker-icon" },
-      { name: "Docker Compose", icon: "logos:docker-icon" },
       { name: "REST APIs", icon: "mdi:api" },
     ],
   },
   tools: {
-    title: "Tools",
+    title: "Engineering Tooling",
     icon: MingcuteToolLine,
     color: "from-emerald-500 to-teal-600",
     skills: [
       { name: "Git / GitHub", icon: "logos:git-icon" },
+      { name: "Vite", icon: "logos:vitejs" },
+      { name: "Docker / Compose", icon: "logos:docker-icon" },
       { name: "Azure", icon: "logos:microsoft-azure" },
       { name: "CI/CD", icon: "simple-icons:githubactions" },
       { name: "Stimulsoft Report", icon: "mdi:file-chart-outline" },
@@ -131,8 +136,8 @@ export default function Skills() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Skills"
-          title="Tech Stack"
-          subtitle="React and TypeScript first, supported by frontend architecture, data handling, and practical backend tooling."
+          title="Engineering Skills"
+          subtitle="Frontend specialization backed by enterprise architecture, application integration, and engineering tooling."
         />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {STACK_KEYS.map((key) => (
