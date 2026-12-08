@@ -4,5 +4,5 @@ export const OG_IMAGE = {
   url: "/opengraph-image.jpg",
   width: 1200,
   height: 630,
-  alt: "Mahdi Delavar, Frontend Developer: React, TypeScript, Next.js",
+  alt: "Mahdi Delavar, Frontend Engineer specializing in enterprise applications",
 };
