@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getPublishedChallenges } from "@/lib/challenges/repository";
 import { getPublishedArticles } from "@/lib/articles/repository";
+import { caseStudies } from "@/lib/case-studies";
 
 const BASE_URL = "https://mahdidelavar.ir";
 
@@ -68,6 +69,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.6,
     },
+    ...caseStudies.map((study): MetadataRoute.Sitemap[number] => ({
+      url: `${BASE_URL}/case-studies/${study.slug}`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    })),
     ...challengeRoutes,
     ...articleRoutes,
   ];
