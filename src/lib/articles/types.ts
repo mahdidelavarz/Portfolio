@@ -18,6 +18,7 @@ export type ArticleMetadata = {
   title: string;
   summary: string;
   publishedAt: string | null;
+  updatedAt?: string;
   readingTime: string;
   tags: string[];
   featured: boolean;

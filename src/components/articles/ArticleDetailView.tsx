@@ -22,6 +22,7 @@ export default function ArticleDetailView({ article }: { article: Article }) {
             <span><span className="sr-only">{messages.published}: </span>{formatArticleDate(article.publishedAt, article.language)}</span><span aria-hidden="true">•</span><span><span className="sr-only">{messages.readingTime}: </span>{article.readingTime}</span>
           </div>
           <h1 className="mt-7 text-3xl font-black leading-[1.18] text-white sm:text-5xl">{article.title}</h1>
+          {article.updatedAt && <p className="mt-3 text-sm text-slate-400">{article.language === "fa" ? "آخرین به‌روزرسانی" : "Last updated"}: {formatArticleDate(article.updatedAt, article.language)}</p>}
           <p className="mt-7 text-lg leading-8 text-slate-300 sm:text-xl sm:leading-9">{article.summary}</p>
           <div className="mt-8 flex flex-wrap gap-2" aria-label={messages.tags}>{article.tags.map((tag) => <span key={tag} className="rounded-md bg-slate-800 px-3 py-1.5 text-xs text-slate-400">{tag}</span>)}</div>
         </div></header>
@@ -29,6 +30,14 @@ export default function ArticleDetailView({ article }: { article: Article }) {
           <EpisodeRecap article={article} />
           {article.content}
           <EpisodeLessons article={article} />
+          {article.project === "ERP" && (
+            <section aria-label={article.language === "fa" ? "مستندات توسعه" : "Development evidence"} className="mt-8 rounded-xl border border-slate-700/50 bg-slate-900/40 p-5">
+              <h2>{article.language === "fa" ? "مستندات توسعه" : "Development evidence"}</h2>
+              <p>{article.language === "fa" ? "سوابق بررسی‌شده توسعه ERP و مستندات مرتبط با این تجربه:" : "Reviewed ERP development history and feature records behind this experience:"}</p>
+              <a href="https://github.com/mahdidelavarz/ERP-dev-history" target="_blank" rel="noopener noreferrer">ERP development history (GitHub)</a>
+            </section>
+          )}
+
         </div>
       </article>
       <EpisodeNavigation article={article} />

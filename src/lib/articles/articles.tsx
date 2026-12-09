@@ -260,6 +260,29 @@ const pageArchitectureArticleEn = (
       probably time to move that rule back to the domain—or introduce a small,
       explicit adapter instead.
     </p>
+
+    <h2>Measured adoption and the boundary of the result</h2>
+    <p>
+      PageShell is used by 57 of the ERP&apos;s 80 pages and reduced code size
+      by 60%. These are measurements of the shared page architecture, not a
+      claim that the whole ERP became 60% smaller or that runtime performance
+      improved by the same amount. Adoption also does not imply that I authored
+      every consuming domain.
+    </p>
+    <p>
+      Later integrations included Inventory Control and its nested quantity
+      management page, as well as view-only attachment adapters for referenced
+      records. These consumers reinforce the original design: shared
+      orchestration can carry a domain&apos;s policies without owning them.
+    </p>
+    <h2>Regression checks for the composition boundary</h2>
+    <ul>
+      <li>A read-only definition must not expose mutation actions through either table mode.</li>
+      <li>Changing a parent route must scope queries and defaults to the new parent.</li>
+      <li>Disabling editing must not accidentally disable unrelated allowed actions.</li>
+      <li>Feature enablement must preserve hook order and explicit configuration.</li>
+    </ul>
+    <p>These are proposed contract tests, not a report of an executed test suite.</p>
   </>
 );
 
@@ -271,6 +294,7 @@ export const articles = [
     summary:
       "How repeated ERP page wiring evolved from an incomplete generic CRUD shell into typed page definitions, a stable orchestrator, and explicit feature adapters.",
     publishedAt: "2026-07-03",
+    updatedAt: "2026-12-09",
     readingTime: "10 min read",
     tags: ["Frontend Architecture", "TypeScript", "React"],
     featured: true,
@@ -285,6 +309,7 @@ export const articles = [
     summary:
       "How the frontend moved beyond edit-in-place CRUD to represent controlled Engineering Editions, Part lineage, lifecycle gates, and current-state validation.",
     publishedAt: "2026-03-10",
+    updatedAt: "2026-12-09",
     readingTime: "10 min read",
     tags: ["Product Engineering", "Workflow", "React"],
     featured: false,
@@ -299,6 +324,7 @@ export const articles = [
     summary:
       "How complex child resources outgrew modal-only management and evolved into parent-aware routes, persistent tabs, and coordinated ERP workspaces.",
     publishedAt: "2025-08-01",
+    updatedAt: "2026-12-09",
     readingTime: "7 min read",
     tags: ["UX Architecture", "Routing", "State Management"],
     featured: false,
@@ -313,6 +339,7 @@ export const articles = [
     summary:
       "How a client-side list component grew into separate client and server tables, why TanStack Table was tried and not adopted, and how table state moved from the URL to per-table persisted stores.",
     publishedAt: "2026-10-25",
+    updatedAt: "2026-12-09",
     readingTime: "9 min read",
     tags: ["Frontend Architecture", "State Management", "TypeScript"],
     featured: false,
@@ -327,6 +354,7 @@ export const articles = [
     summary:
       "روایت شکل‌گیری PageShell؛ از wiring تکراری pageهای CRUD تا یک قرارداد تایپ‌شده که orchestration مشترک را از behavior دامنه جدا نگه می‌دارد.",
     publishedAt: "2026-07-03",
+    updatedAt: "2026-12-09",
     readingTime: "حدود ۱۰ دقیقه",
     tags: ["معماری فرانت‌اند", "TypeScript", "React"],
     featured: true,
@@ -341,6 +369,7 @@ export const articles = [
     summary:
       "روایت frontend یک فرایند مهندسی که باید تعریف قبلی را حفظ می‌کرد، revision جدید می‌ساخت و تفاوت Partهای جاری و تاریخی را جدی می‌گرفت.",
     publishedAt: "2026-03-10",
+    updatedAt: "2026-12-09",
     readingTime: "حدود ۱۰ دقیقه",
     tags: ["مهندسی محصول", "گردش کار", "React"],
     featured: false,
@@ -355,6 +384,7 @@ export const articles = [
     summary:
       "روایت resourceهایی که دیگر داخل modal جا نمی‌شدند و به routeهای parent-aware، tabهای ماندگار و workspace هماهنگ تبدیل شدند.",
     publishedAt: "2025-08-01",
+    updatedAt: "2026-12-09",
     readingTime: "حدود ۷ دقیقه",
     tags: ["معماری تجربه کاربری", "مسیریابی", "مدیریت وضعیت"],
     featured: false,
@@ -369,6 +399,7 @@ export const articles = [
     summary:
       "اینکه یک table ساده‌ی client-side چطور به دو table جدا برای client و server رسید، چرا TanStack Table را امتحان کردم و نگه نداشتم، و state جدول‌ها چطور از URL به storeهای جدا برای هر table رسید.",
     publishedAt: "2026-10-25",
+    updatedAt: "2026-12-09",
     readingTime: "حدود ۹ دقیقه",
     tags: ["معماری فرانت‌اند", "مدیریت وضعیت", "TypeScript"],
     featured: false,
