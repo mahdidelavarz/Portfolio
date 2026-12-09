@@ -31,11 +31,11 @@ export default function SeriesTimeline({ language }: { language: ArticleLanguage
           return (
             <details key={chapter.number} open={index === 0 || count > 0} className="group rounded-2xl border border-slate-700/60 bg-slate-900/40">
               <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-3 rounded-2xl p-5 focus-visible:outline-2 focus-visible:outline-cyan-300 sm:p-6">
-                <div>
-                  <p className="text-xs font-medium text-cyan-400">{fa ? "فصل" : "Chapter"} {number(chapter.number)}</p>
-                  <h3 className="mt-1 text-xl font-semibold text-white">{fa ? chapter.fa : chapter.en}</h3>
-                  <p className="mt-2 text-sm text-slate-400">{number(count)} / {number(entries.length)} {fa ? "منتشرشده" : "published"}</p>
-                </div>
+                <span className="block">
+                  <span className="block text-xs font-medium text-cyan-400">{fa ? "فصل" : "Chapter"} {number(chapter.number)}</span>
+                  <span className="mt-1 block text-xl font-semibold text-white">{fa ? chapter.fa : chapter.en}</span>
+                  <span className="mt-2 block text-sm text-slate-400">{number(count)} / {number(entries.length)} {fa ? "منتشرشده" : "published"}</span>
+                </span>
                 <span aria-hidden="true" className="text-xl text-slate-400 transition-transform group-open:rotate-180">⌄</span>
               </summary>
               <ol start={entries[0]?.number ?? 1} className="mx-5 mb-6 border-s border-slate-700/70 sm:mx-6">
