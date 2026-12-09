@@ -16,6 +16,7 @@ type StackKey = "core" | "state" | "architecture" | "supporting" | "tools";
 type Skill = {
   name: string;
   icon: string;
+  iconColor?: string;
 };
 
 type SkillStack = {
@@ -37,7 +38,12 @@ const SKILL_STACKS: SkillStackMap = {
       { name: "JavaScript", icon: "logos:javascript" },
       { name: "TypeScript", icon: "logos:typescript-icon" },
       { name: "Next.js", icon: "logos:nextjs-icon" },
+      { name: "Next.js App Router", icon: "mdi:routes", iconColor: "#e2e8f0" },
+      { name: "React Router", icon: "simple-icons:reactrouter", iconColor: "#f44250" },
+      { name: "TanStack Router", icon: "mdi:map-marker-path", iconColor: "#f59e0b" },
       { name: "Tailwind CSS", icon: "logos:tailwindcss-icon" },
+      { name: "Component Composition", icon: "mdi:puzzle-outline", iconColor: "#a78bfa" },
+      { name: "React Performance Optimization", icon: "mdi:speedometer", iconColor: "#34d399" },
     ],
   },
   state: {
@@ -48,7 +54,12 @@ const SKILL_STACKS: SkillStackMap = {
       { name: "TanStack Query", icon: "logos:react-query-icon" },
       { name: "Zustand", icon: "devicon:zustand" },
       { name: "React Hook Form", icon: "simple-icons:reacthookform" },
-      { name: "React Router", icon: "simple-icons:reactrouter" },
+      { name: "React Context API", icon: "logos:react" },
+      { name: "Custom React Hooks", icon: "mdi:hook", iconColor: "#38bdf8" },
+      { name: "Query Cache Management", icon: "mdi:database-sync-outline", iconColor: "#fbbf24" },
+      { name: "Dependent & Cascading Fields", icon: "mdi:source-branch", iconColor: "#c084fc" },
+      { name: "Schema-Based Validation", icon: "mdi:shield-check-outline", iconColor: "#34d399" },
+      { name: "Dynamic Form Generation", icon: "mdi:form-textbox", iconColor: "#fb7185" },
     ],
   },
   architecture: {
@@ -121,7 +132,12 @@ function SkillGroup({ stack }: { stack: SkillStack }) {
             key={skill.name}
             className="flex items-center gap-2 rounded-lg border border-slate-600/50 bg-slate-900/40 px-3 py-1.5 text-sm text-slate-200"
           >
-            <Icon icon={skill.icon} className="h-4 w-4 shrink-0" />
+            <Icon
+              icon={skill.icon}
+              color={skill.iconColor}
+              className="h-4 w-4 shrink-0"
+              aria-hidden="true"
+            />
             {skill.name}
           </li>
         ))}
