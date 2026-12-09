@@ -61,14 +61,18 @@ export function getAlternateLanguageVersion(article: Article): Article | undefin
   return getArticleBySlug(article.slug, alternateLanguage);
 }
 
-export function getSeriesEpisodes(language: ArticleLanguage): Article[] {
+export function getCollectionArticles(language: ArticleLanguage, collectionId: string): Article[] {
+  return getPublishedArticles(language).filter(article => article.collectionId === collectionId);
+}
+
+export function getSeriesEpisodes(language: ArticleLanguage, collectionId = "erp"): Article[] {
   return getPublishedArticles(language)
-    .filter((article) => article.episode)
+    .filter((article) => article.collectionId === collectionId && article.episode)
     .sort((a, b) => a.episode!.number - b.episode!.number);
 }
 
 export function getAdjacentEpisodes(article: Article) {
-  const episodes = getSeriesEpisodes(article.language);
+  const episodes = getSeriesEpisodes(article.language, article.collectionId ?? "erp");
   const index = episodes.findIndex((candidate) => candidate.slug === article.slug);
 
   return {

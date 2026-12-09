@@ -23,6 +23,8 @@ export type ArticleMetadata = {
   tags: string[];
   featured: boolean;
   project?: string;
+  /** Optional editorial collection; independent articles need no collection. */
+  collectionId?: string;
   status: ArticleStatus;
   episode?: ArticleEpisode;
 };

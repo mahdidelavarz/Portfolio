@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { getArticleMessages, getArticlePath } from "@/lib/articles/locale";
 import { getSeriesEpisodes } from "@/lib/articles/repository";
-import { seriesChapters, seriesPlan } from "@/lib/articles/series";
+import type { articleCollections } from "@/lib/articles/collections";
 import type { ArticleLanguage } from "@/lib/articles/types";
 
-export default function SeriesTimeline({ language }: { language: ArticleLanguage }) {
+export default function SeriesTimeline({ language, collection }: { language: ArticleLanguage; collection: (typeof articleCollections)[number] }) {
   const messages = getArticleMessages(language);
-  const episodes = getSeriesEpisodes(language);
-  const planned = seriesPlan[language];
+  const episodes = getSeriesEpisodes(language, collection.id);
+  const planned = collection.plan[language];
+  const seriesChapters = collection.chapters;
   const fa = language === "fa";
   const locale = fa ? "fa-IR" : "en";
   const number = (value: number) => value.toLocaleString(locale);

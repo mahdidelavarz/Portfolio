@@ -46,9 +46,9 @@ export function EpisodeNavigation({ article }: { article: Article }) {
   if (!article.episode) return null;
   const messages = getArticleMessages(article.language);
   const { previous, next } = getAdjacentEpisodes(article);
-  const upcoming = seriesPlan[article.language].find(
+  const upcoming = article.collectionId === "erp" ? seriesPlan[article.language].find(
     (entry) => entry.number === article.episode!.number + 1,
-  );
+  ) : undefined;
 
   return (
     <nav

@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getPublishedChallenges } from "@/lib/challenges/repository";
 import { getPublishedArticles } from "@/lib/articles/repository";
-import { caseStudies } from "@/lib/case-studies";
 
 const BASE_URL = "https://mahdidelavar.ir";
 
@@ -71,6 +70,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { url: `${BASE_URL}/challenges/enterprise`, changeFrequency: "monthly", priority: 0.8 },
     ...challengeRoutes,
+    { url: `${BASE_URL}/articles/collections/erp`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/fa/articles/collections/erp`, changeFrequency: "monthly", priority: 0.8 },
     ...articleRoutes,
   ];
 }

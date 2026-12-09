@@ -1,3 +1,8 @@
+# Retired case-study source material
+
+Editorial reference only. All seven former case studies are preserved below as source material, not registered articles. Metrics remain in Experiences and existing PageShell articles and draft 34. No new episode published.
+
+```ts
 export const caseStudies = [
   {
     "slug": "metadata-driven-page-architecture",
@@ -171,3 +176,5 @@ export const caseStudies = [
 export function getCaseStudy(slug: string) {
   return caseStudies.find((study) => study.slug === slug);
 }
+
+```
