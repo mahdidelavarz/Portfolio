@@ -274,5 +274,27 @@ const visible = processed.slice(page * pageSize, (page + 1) * pageSize);`}</code
       component is rarely rendering. It is deciding who owns each piece of
       state, and keeping that decision the same on every page that uses it.
     </p>
+
+    <h2>Follow-up: semantic filters and editing are separate concerns</h2>
+    <p>
+      Later development added semantic server presets for record status and
+      workflow step alongside ordinary column filters. Switching a preset
+      clears the parameters owned by that filter bar before applying the next
+      selection. The server interprets the domain-specific meaning rather than
+      requiring the shared table to understand business roles.
+    </p>
+    <p>
+      A separate EditableTable was also introduced for scenarios that need
+      column editors, row and bulk edit modes, and explicit save/cancel behavior.
+      I would keep draft edits separate from persisted browsing preferences:
+      editing state has a different lifecycle and must not accidentally survive
+      a context change.
+    </p>
+    <p>
+      Useful proposed regression checks include identical mixed AND/OR results
+      across client and server, independent keys for embedded tables, selection
+      exclusion on hydration, and preset switching without stale parameters.
+      These are test targets rather than measured test results.
+    </p>
   </>
 );
