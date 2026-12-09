@@ -30,6 +30,14 @@ export default function ArticleDetailView({ article }: { article: Article }) {
           <EpisodeRecap article={article} />
           {article.content}
           <EpisodeLessons article={article} />
+          {article.project === "ERP" && (
+            <section aria-label={article.language === "fa" ? "مستندات توسعه" : "Development evidence"} className="mt-8 rounded-xl border border-slate-700/50 bg-slate-900/40 p-5">
+              <h2>{article.language === "fa" ? "مستندات توسعه" : "Development evidence"}</h2>
+              <p>{article.language === "fa" ? "سوابق بررسی‌شده توسعه ERP و مستندات مرتبط با این تجربه:" : "Reviewed ERP development history and feature records behind this experience:"}</p>
+              <a href="https://github.com/mahdidelavarz/ERP-dev-history" target="_blank" rel="noopener noreferrer">ERP development history (GitHub)</a>
+            </section>
+          )}
+
         </div>
       </article>
       <EpisodeNavigation article={article} />
