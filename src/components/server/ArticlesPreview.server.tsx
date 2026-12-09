@@ -21,10 +21,10 @@ export default function ArticlesPreview() {
           <div className="h-px w-12 bg-gradient-to-r from-cyan-500 to-transparent sm:w-20" />
         </div>
         <h2 className="mb-5 text-4xl font-bold sm:text-5xl lg:text-6xl">
-          <span className="bg-gradient-to-r from-white via-sky-400 to-white bg-clip-text text-transparent">Engineering Journal</span>
+          <span className="bg-gradient-to-r from-white via-sky-400 to-white bg-clip-text text-transparent">Engineering Articles</span>
         </h2>
         <p className="mx-auto max-w-3xl text-base leading-8 text-slate-400 sm:text-lg">
-          Follow the development of a manufacturing ERP, from its first components to shared architecture, business workflows and production planning.
+          Technical articles and development stories on software engineering, frontend architecture and independent projects. Explore the ERP Engineering Journal as one of the collections.
         </p>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">

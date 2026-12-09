@@ -5,13 +5,14 @@ import type { Article, ArticleLanguage } from "@/lib/articles/types";
 type Props = {
   language: ArticleLanguage;
   alternateArticle?: Article;
+  alternateHref?: string;
 };
 
-export default function ArticleLanguageSwitcher({ language, alternateArticle }: Props) {
+export default function ArticleLanguageSwitcher({ language, alternateArticle, alternateHref: collectionHref }: Props) {
   const alternateLanguage: ArticleLanguage = language === "en" ? "fa" : "en";
-  const alternateHref = alternateArticle
+  const alternateHref = collectionHref ?? (alternateArticle
     ? `${getArticlesPath(alternateLanguage)}/${alternateArticle.slug}`
-    : getArticlesPath(alternateLanguage);
+    : getArticlesPath(alternateLanguage));
 
   return (
     <div className="flex items-center gap-2 text-xs font-semibold" aria-label="Language switcher">

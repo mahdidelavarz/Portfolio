@@ -4,10 +4,10 @@ export const articleMessages = {
   en: {
     articles: "Articles",
     brand: "Engineering Articles",
-    brandDescription: "Notes, decisions, and case studies",
+    brandDescription: "Notes, decisions, and development stories",
     eyebrow: "Engineering notes",
-    indexTitle: "ERP Engineering Journal",
-    indexIntroduction: "A development story about frontend architecture, business workflows, and engineering decisions in a manufacturing ERP. Existing technical articles remain available while the chronological series is prepared.",
+    indexTitle: "Engineering Articles",
+    indexIntroduction: "Technical articles, engineering decisions, and development stories across software architecture, frontend engineering, and independent projects.",
     collection: "Growing collection",
     allArticles: "All articles",
     allArticlesNav: "All articles",
@@ -43,8 +43,8 @@ export const articleMessages = {
     brand: "مقاله‌های مهندسی",
     brandDescription: "یادداشت‌ها، تصمیم‌ها و مطالعات فنی",
     eyebrow: "یادداشت‌های مهندسی",
-    indexTitle: "روایت مهندسی توسعه ERP",
-    indexIntroduction: "روایت توسعه یک ERP تولیدی؛ از معماری فرانت‌اند و تصمیم‌های مهندسی تا گردش کار و برنامه‌ریزی تولید. مقاله‌های فنی قبلی تا آماده شدن مجموعه داستانی در دسترس می‌مانند.",
+    indexTitle: "مقاله‌های مهندسی",
+    indexIntroduction: "مقاله‌های فنی، تصمیم‌های مهندسی و روایت توسعه نرم‌افزار؛ از معماری و مهندسی فرانت‌اند تا تجربه ساخت پروژه‌های مستقل.",
     collection: "مجموعه‌ای در حال رشد",
     allArticles: "همه مقاله‌ها",
     allArticlesNav: "همه مقاله‌ها",
@@ -96,4 +96,8 @@ export function formatArticleDate(date: string | null, language: ArticleLanguage
     month: "long",
     day: "numeric",
   }).format(new Date(`${date}T00:00:00`));
+}
+
+export function getCollectionPath(language: ArticleLanguage, id: string) {
+  return `${getArticlesPath(language)}/collections/${id}`;
 }

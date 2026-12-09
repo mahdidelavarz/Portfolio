@@ -4,7 +4,7 @@ import ArticleLanguageSwitcher from "./ArticleLanguageSwitcher";
 import { getArticleMessages, getArticlesPath } from "@/lib/articles/locale";
 import type { Article, ArticleLanguage } from "@/lib/articles/types";
 
-export default function ArticlesShell({ children, language, alternateArticle }: { children: React.ReactNode; language: ArticleLanguage; alternateArticle?: Article }) {
+export default function ArticlesShell({ children, language, alternateArticle, alternateHref }: { children: React.ReactNode; language: ArticleLanguage; alternateArticle?: Article; alternateHref?: string }) {
   const messages = getArticleMessages(language);
   const articlesPath = getArticlesPath(language);
   return (
@@ -24,7 +24,7 @@ export default function ArticlesShell({ children, language, alternateArticle }: 
             </span>
           </Link>
           <nav aria-label={messages.articles} className="flex items-center gap-1 text-sm text-slate-300">
-            <ArticleLanguageSwitcher language={language} alternateArticle={alternateArticle} />
+            <ArticleLanguageSwitcher language={language} alternateArticle={alternateArticle} alternateHref={alternateHref} />
             <Link href={articlesPath} className="hidden rounded-lg px-3 py-2 transition hover:bg-white/5 hover:text-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 sm:block">{messages.allArticlesNav}</Link>
             <Link href="/" className="rounded-lg px-3 py-2 transition hover:bg-white/5 hover:text-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300">{messages.portfolio}</Link>
           </nav>

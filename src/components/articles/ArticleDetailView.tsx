@@ -2,7 +2,7 @@ import Link from "next/link";
 import ArticleCard from "./ArticleCard";
 import ArticlesShell from "./ArticlesShell";
 import { EpisodeBadge, EpisodeLessons, EpisodeNavigation, EpisodeRecap } from "./EpisodeParts";
-import { formatArticleDate, getArticleMessages, getArticlesPath } from "@/lib/articles/locale";
+import { formatArticleDate, getArticleMessages, getArticlesPath, getCollectionPath } from "@/lib/articles/locale";
 import { getAlternateLanguageVersion, getRelatedArticles } from "@/lib/articles/repository";
 import type { Article } from "@/lib/articles/types";
 
@@ -18,7 +18,8 @@ export default function ArticleDetailView({ article }: { article: Article }) {
           <Link href={getArticlesPath(article.language)} className="inline-flex self-start rounded-lg text-sm font-semibold text-cyan-300 transition hover:text-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-4 focus-visible:ring-offset-slate-950"><span className="rtl:-scale-x-100" aria-hidden="true">←</span>&nbsp; {messages.backToArticles}</Link>
           <div className="mt-9 flex flex-wrap items-center gap-3 text-sm text-slate-500">
             <EpisodeBadge article={article} />
-            {article.project && <span className="rounded-full border border-cyan-400/25 bg-cyan-400/10 px-3 py-1 text-cyan-300">{article.project}</span>}
+            {article.collectionId && <Link href={getCollectionPath(article.language, article.collectionId)} className="rounded-full border border-cyan-400/25 bg-cyan-400/10 px-3 py-1 text-cyan-300 hover:underline">{article.project ?? article.collectionId}</Link>}
+            {article.project && !article.collectionId && <span className="rounded-full border border-cyan-400/25 bg-cyan-400/10 px-3 py-1 text-cyan-300">{article.project}</span>}
             <span><span className="sr-only">{messages.published}: </span>{formatArticleDate(article.publishedAt, article.language)}</span><span aria-hidden="true">•</span><span><span className="sr-only">{messages.readingTime}: </span>{article.readingTime}</span>
           </div>
           <h1 className="mt-7 text-3xl font-black leading-[1.18] text-white sm:text-5xl">{article.title}</h1>
