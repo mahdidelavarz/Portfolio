@@ -82,7 +82,7 @@ const Home = memo(function Home({ scrollToSection }: HomeProps) {
             <p className="text-sm sm:text-base lg:text-lg text-slate-400 mb-8 sm:mb-10 max-w-3xl mx-auto leading-relaxed px-2">
               I specialize in enterprise applications and frontend architecture,
               building reusable systems for data-intensive interfaces and
-              business workflows with React and TypeScript.
+              business workflows with React/Next and TypeScript.
             </p>
 
             {/* Action Buttons - Compact on mobile */}
