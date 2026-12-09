@@ -22,6 +22,7 @@ export default function ArticleDetailView({ article }: { article: Article }) {
             <span><span className="sr-only">{messages.published}: </span>{formatArticleDate(article.publishedAt, article.language)}</span><span aria-hidden="true">•</span><span><span className="sr-only">{messages.readingTime}: </span>{article.readingTime}</span>
           </div>
           <h1 className="mt-7 text-3xl font-black leading-[1.18] text-white sm:text-5xl">{article.title}</h1>
+          {article.updatedAt && <p className="mt-3 text-sm text-slate-400">{article.language === "fa" ? "آخرین به‌روزرسانی" : "Last updated"}: {formatArticleDate(article.updatedAt, article.language)}</p>}
           <p className="mt-7 text-lg leading-8 text-slate-300 sm:text-xl sm:leading-9">{article.summary}</p>
           <div className="mt-8 flex flex-wrap gap-2" aria-label={messages.tags}>{article.tags.map((tag) => <span key={tag} className="rounded-md bg-slate-800 px-3 py-1.5 text-xs text-slate-400">{tag}</span>)}</div>
         </div></header>
