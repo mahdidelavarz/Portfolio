@@ -9,6 +9,7 @@ import ArticlesPreview from "@/components/server/ArticlesPreview.server";
 import About from "@/components/client/About";
 import Experiences from "@/components/client/Experiences";
 import Projects from "@/components/client/Projects";
+import CaseStudies from "@/components/server/CaseStudies";
 import Skills from "@/components/client/Skills";
 import Education from "@/components/client/Education";
 import ContactMe from "@/components/client/ContactMe";
@@ -135,9 +136,14 @@ export default function Page() {
           {/* Projects Section */}
           <Section
             id="projects"
-            title="Featured Projects"
+            title="Engineering Case Studies and Projects"
             aria-label="Projects Section"
           >
+            <div className="bg-gradient-to-bl from-blue-950 via-gray-950 to-blue-950 pt-20 md:pt-28">
+              <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+                <CaseStudies />
+              </div>
+            </div>
             <Projects />
           </Section>
 

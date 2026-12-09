@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getPublishedChallenges } from "@/lib/challenges/repository";
 import { getPublishedArticles } from "@/lib/articles/repository";
+import { caseStudies } from "@/lib/case-studies";
 
 const BASE_URL = "https://mahdidelavar.ir";
 
