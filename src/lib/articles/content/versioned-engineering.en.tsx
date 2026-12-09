@@ -277,6 +277,22 @@ export const versionedEngineeringArticleEn = (
       That is the part I would test as a domain contract, not leave distributed
       across individual screens.
     </p>
+
+    <h2>Follow-up: reporting must distinguish current state from change history</h2>
+    <p>
+      Later work made revision lineage more readable by displaying the predecessor
+      item name instead of its internal identifier. The Tag-level reporting
+      integration also separated the final valid Part List from the changes
+      report. Both use the owning Tag as their scope, but answer different
+      questions: what is valid now, and what changed during revision?
+    </p>
+    <p>
+      I would test these boundaries with a small synthetic fixture: an unchanged
+      item, a replaced item with a predecessor, and a removed item. The current
+      projection and change projection should each include only the appropriate
+      rows, while preserving the original history. This is a proposed regression
+      test, not a claim that it has already been executed.
+    </p>
   </>
 );
 
