@@ -1,0 +1,669 @@
+{
+  "coverage": {
+    "reviewedCommits": 495,
+    "from": "2024-11-19",
+    "through": "2026-08-26",
+    "source": "https://github.com/mahdidelavarz/ERP-dev-history"
+  },
+  "status": "proposed; not publication approval",
+  "chapters": [
+    {
+      "number": 1,
+      "en": "Foundations",
+      "fa": "شکل‌گیری زیرساخت اولیه"
+    },
+    {
+      "number": 2,
+      "en": "Growing beyond simple pages",
+      "fa": "عبور از صفحات ساده"
+    },
+    {
+      "number": 3,
+      "en": "Business complexity",
+      "fa": "پیچیده شدن منطق تجاری"
+    },
+    {
+      "number": 4,
+      "en": "Architectural maturity",
+      "fa": "بلوغ معماری"
+    },
+    {
+      "number": 5,
+      "en": "Production planning",
+      "fa": "ورود به برنامه‌ریزی تولید"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "chapter": 1,
+      "period": "Nov 2024",
+      "title": "Starting from Scratch",
+      "titleFa": "شروع توسعه از صفر",
+      "evidence": [
+        "33b7fb6f"
+      ],
+      "track": "Application Shell",
+      "question": "How did the initial layout establish shared structure?"
+    },
+    {
+      "number": 2,
+      "chapter": 1,
+      "period": "Nov 2024",
+      "title": "The First Data Table",
+      "titleFa": "اولین جدول عمومی",
+      "evidence": [
+        "29f27198"
+      ],
+      "track": "DataTable",
+      "question": "Why extract the first list into a generic component?"
+    },
+    {
+      "number": 3,
+      "chapter": 1,
+      "period": "Jan–Mar 2025",
+      "title": "Navigation Becomes Data-Driven",
+      "titleFa": "ناوبری مبتنی بر داده",
+      "evidence": [
+        "b272ad59"
+      ],
+      "track": "Sidebar",
+      "question": "How did menu data become navigation hierarchy?"
+    },
+    {
+      "number": 4,
+      "chapter": 1,
+      "period": "Feb–Apr 2025",
+      "title": "The First Real CRUD Page",
+      "titleFa": "اولین صفحه کامل CRUD",
+      "evidence": [
+        "c427a9c4",
+        "345dc10f"
+      ],
+      "track": "Menu administration",
+      "question": "What did the first complete CRUD flow require?"
+    },
+    {
+      "number": 5,
+      "chapter": 1,
+      "period": "Feb–May 2025",
+      "title": "Building Reusable Form Controls",
+      "titleFa": "ساخت کنترل‌های مشترک فرم",
+      "evidence": [
+        "09dfe2b1",
+        "1533ad97"
+      ],
+      "track": "Forms",
+      "question": "Which form behavior belongs in shared controls?"
+    },
+    {
+      "number": 6,
+      "chapter": 1,
+      "period": "Mar–Jun 2025",
+      "title": "Designing an ERP Design System",
+      "titleFa": "طراحی سیستم بصری ERP",
+      "evidence": [
+        "6b63dead",
+        "1d0a8ba6"
+      ],
+      "track": "Theme",
+      "question": "How did theme tokens and RTL affect reuse?"
+    },
+    {
+      "number": 7,
+      "chapter": 1,
+      "period": "Apr–Jul 2025",
+      "title": "When a Simple Table Wasn't Enough",
+      "titleFa": "وقتی جدول ساده کافی نبود",
+      "evidence": [
+        "f2ebbba3",
+        "420045c8",
+        "c23efa17"
+      ],
+      "track": "DataTable",
+      "question": "How did filters, typed actions and selection reshape the table?"
+    },
+    {
+      "number": 8,
+      "chapter": 1,
+      "period": "Jun 2025",
+      "title": "Connecting Departments and Stock",
+      "titleFa": "ارتباط دپارتمان و انبار",
+      "evidence": [
+        "c7e9cd0b",
+        "c28f3e6a"
+      ],
+      "track": "Stock / Department",
+      "question": "How did related records test shared CRUD patterns?"
+    },
+    {
+      "number": 9,
+      "chapter": 2,
+      "period": "Jun–Aug 2025",
+      "title": "Authentication and Protected Routes",
+      "titleFa": "احراز هویت و مسیرهای محافظت‌شده",
+      "evidence": [
+        "243d3270",
+        "24c382ed"
+      ],
+      "track": "Authentication",
+      "question": "How did authentication become an application-level concern?"
+    },
+    {
+      "number": 10,
+      "chapter": 2,
+      "period": "Jul 2025",
+      "title": "Files Belong to Business Records",
+      "titleFa": "فایل‌ها متعلق به رکوردهای تجاری‌اند",
+      "evidence": [
+        "23037492",
+        "84b7a0aa"
+      ],
+      "track": "File manager",
+      "question": "Why scope files by menu and record?"
+    },
+    {
+      "number": 11,
+      "chapter": 2,
+      "period": "Jul–Aug 2025",
+      "title": "From Users to Permissions",
+      "titleFa": "از کاربران تا دسترسی‌ها",
+      "evidence": [
+        "59c68aa3",
+        "230c37e5",
+        "31cfa8da"
+      ],
+      "track": "User / Role",
+      "question": "What belongs to UI permission checks versus server authorization?"
+    },
+    {
+      "number": 12,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "Organizing Server State",
+      "titleFa": "سازمان‌دهی وضعیت سمت سرور",
+      "evidence": [
+        "4c878972",
+        "08611558",
+        "ed1acffb"
+      ],
+      "track": "Queries / Lookup",
+      "question": "Why separate list, lookup, and mutation contracts?"
+    },
+    {
+      "number": 13,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "When the Data Got Too Big",
+      "titleFa": "وقتی داده بزرگ شد",
+      "evidence": [
+        "641dc722",
+        "27ea56c6"
+      ],
+      "track": "ServerTable",
+      "question": "When does server-side processing replace client filtering?"
+    },
+    {
+      "number": 14,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "Trying and Rejecting TanStack Table",
+      "titleFa": "آزمایش و کنار گذاشتن TanStack Table",
+      "evidence": [
+        "68e130a7",
+        "984913e4"
+      ],
+      "track": "ServerTable",
+      "question": "What did the library experiment reveal about project fit?"
+    },
+    {
+      "number": 15,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "Who Owns the Table State?",
+      "titleFa": "مالک وضعیت جدول کیست؟",
+      "evidence": [
+        "dec1f142",
+        "34a37e56"
+      ],
+      "track": "Table state",
+      "question": "Why move table state away from URL parameters?"
+    },
+    {
+      "number": 16,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "Escaping Nested Modals",
+      "titleFa": "خروج از مودال‌های تودرتو",
+      "evidence": [
+        "3bb70ebb"
+      ],
+      "track": "Workflow",
+      "question": "When does a child resource need a route?"
+    },
+    {
+      "number": 17,
+      "chapter": 2,
+      "period": "Aug 2025",
+      "title": "Building a Multi-Tab Workspace",
+      "titleFa": "ساخت فضای کاری چندتب",
+      "evidence": [
+        "37172be4"
+      ],
+      "track": "Workspace",
+      "question": "How can routes identify retained workspaces?"
+    },
+    {
+      "number": 18,
+      "chapter": 2,
+      "period": "Aug–Sep 2025",
+      "title": "From Components to Features",
+      "titleFa": "از کامپوننت‌ها تا ساختار Feature-based",
+      "evidence": [
+        "5a6850a0",
+        "77057b06"
+      ],
+      "track": "Architecture",
+      "question": "Which code belongs to domains versus shared features?"
+    },
+    {
+      "number": 19,
+      "chapter": 2,
+      "period": "Sep 2025",
+      "title": "One Store per Table",
+      "titleFa": "یک Store برای هر جدول",
+      "evidence": [
+        "bf0b4a8c",
+        "b7084a40",
+        "1c6dee92"
+      ],
+      "track": "Table state",
+      "question": "Why did singleton state fail and how were stores isolated?"
+    },
+    {
+      "number": 20,
+      "chapter": 3,
+      "period": "Sep 2025",
+      "title": "Modeling Projects and Products",
+      "titleFa": "مدل‌سازی پروژه‌ها و محصولات",
+      "evidence": [
+        "35f7e1fa",
+        "ee4375fc"
+      ],
+      "track": "Sales",
+      "question": "How did typed project contracts shape the UI?"
+    },
+    {
+      "number": 21,
+      "chapter": 3,
+      "period": "Sep 2025",
+      "title": "Connecting Documents to Projects",
+      "titleFa": "اتصال اسناد به پروژه‌ها",
+      "evidence": [
+        "07abec88",
+        "c2420c1f"
+      ],
+      "track": "Files / Sales",
+      "question": "How did document categories and ZIP flows evolve?"
+    },
+    {
+      "number": 22,
+      "chapter": 3,
+      "period": "Sep–Oct 2025",
+      "title": "Stop Rewriting the Same Hooks",
+      "titleFa": "پایان تکرار Hookها",
+      "evidence": [
+        "20f85d91",
+        "f7ec1042"
+      ],
+      "track": "Factories",
+      "question": "What can service and hook factories centralize?"
+    },
+    {
+      "number": 23,
+      "chapter": 3,
+      "period": "Sep–Oct 2025",
+      "title": "From Forms to Entity Definitions",
+      "titleFa": "از فرم‌ها تا تعریف Entity",
+      "evidence": [
+        "5ae0fc23",
+        "3a118c54",
+        "f7ec1042"
+      ],
+      "track": "Entity forms",
+      "question": "How did data and form orchestration become generic?"
+    },
+    {
+      "number": 24,
+      "chapter": 3,
+      "period": "Oct 2025",
+      "title": "Building an Approval Inbox",
+      "titleFa": "ساخت کارتابل تأیید درخواست‌ها",
+      "evidence": [
+        "ded383bf",
+        "638f0ca6",
+        "e288590d"
+      ],
+      "track": "Cartable",
+      "question": "Why did pending work need a task-oriented interface?"
+    },
+    {
+      "number": 25,
+      "chapter": 3,
+      "period": "Oct 2025",
+      "title": "Engineering Starts Where Sales Ends",
+      "titleFa": "مهندسی از پایان فروش شروع می‌شود",
+      "evidence": [
+        "a4522400",
+        "8ce38e54"
+      ],
+      "track": "Sales / Engineering",
+      "question": "What does final approval hand off to engineering?"
+    },
+    {
+      "number": 26,
+      "chapter": 3,
+      "period": "Oct–Nov 2025",
+      "title": "Why Engineering Data Needs Versions",
+      "titleFa": "چرا داده مهندسی نسخه می‌خواهد",
+      "evidence": [
+        "a7541911",
+        "f3c4aa48"
+      ],
+      "track": "Edition",
+      "question": "Why preserve a completed definition instead of editing in place?"
+    },
+    {
+      "number": 27,
+      "chapter": 3,
+      "period": "Oct–Dec 2025",
+      "title": "Preserving the Identity of a Part",
+      "titleFa": "حفظ هویت و تاریخچه قطعه",
+      "evidence": [
+        "f7ec1042",
+        "014fb21e"
+      ],
+      "track": "Part lineage",
+      "question": "How do revision and positional identity interact?"
+    },
+    {
+      "number": 28,
+      "chapter": 3,
+      "period": "Oct 2025–Feb 2026",
+      "title": "Building the Pump Catalog",
+      "titleFa": "ساخت کاتالوگ پمپ",
+      "evidence": [
+        "4daf772c",
+        "63b29959"
+      ],
+      "track": "Pump catalog",
+      "question": "What reusable patterns did catalog administration exercise?"
+    },
+    {
+      "number": 29,
+      "chapter": 3,
+      "period": "Dec 2025",
+      "title": "One Reporting Pipeline",
+      "titleFa": "یک مسیر مشترک تولید گزارش",
+      "evidence": [
+        "bcf3223e",
+        "14379558",
+        "0342abea"
+      ],
+      "track": "Reporting",
+      "question": "How can report generation be shared without owning domain templates?"
+    },
+    {
+      "number": 30,
+      "chapter": 3,
+      "period": "Dec 2025–Jan 2026",
+      "title": "Current Data Is Not Historical Data",
+      "titleFa": "داده جاری با تاریخچه یکی نیست",
+      "evidence": [
+        "6dcae112",
+        "8acc423f"
+      ],
+      "track": "Engineering reports",
+      "question": "Why distinguish valid part lists from change reports?"
+    },
+    {
+      "number": 31,
+      "chapter": 4,
+      "period": "Jan 2026",
+      "title": "Modeling Manufacturing Technology",
+      "titleFa": "مدل‌سازی فناوری تولید",
+      "evidence": [
+        "12e4760d"
+      ],
+      "track": "Technology",
+      "question": "How do steps and tools fit nested administration?"
+    },
+    {
+      "number": 32,
+      "chapter": 4,
+      "period": "Jan 2026",
+      "title": "The First PageShell",
+      "titleFa": "اولین PageShell",
+      "evidence": [
+        "3f7e8893"
+      ],
+      "track": "PageShell",
+      "question": "Why was component reuse insufficient?"
+    },
+    {
+      "number": 33,
+      "chapter": 4,
+      "period": "Feb 2026",
+      "title": "Making PageShell Extensible",
+      "titleFa": "قابل توسعه کردن PageShell",
+      "evidence": [
+        "5620b416"
+      ],
+      "track": "Feature adapters",
+      "question": "How did optional capabilities shape the shell boundary?"
+    },
+    {
+      "number": 34,
+      "chapter": 4,
+      "period": "Feb 2026 onward",
+      "title": "57 Pages, One Shell",
+      "titleFa": "۵۷ صفحه، یک قالب",
+      "evidence": [
+        "d5c5a46d"
+      ],
+      "track": "PageShell",
+      "question": "What made typed page definitions viable? Preserve 60% code reduction and 57/80 adoption."
+    },
+    {
+      "number": 35,
+      "chapter": 4,
+      "period": "Feb 2026",
+      "title": "Read-Only Is Not Non-Editable",
+      "titleFa": "فقط‌خواندنی با غیرقابل‌ویرایش فرق دارد",
+      "evidence": [
+        "808f696b",
+        "b4d4d3a9"
+      ],
+      "track": "Action policies",
+      "question": "How should independent action policies compose?"
+    },
+    {
+      "number": 36,
+      "chapter": 4,
+      "period": "Feb 2026",
+      "title": "Selecting Tools Inside a Generic Page",
+      "titleFa": "انتخاب ابزار در صفحه عمومی",
+      "evidence": [
+        "de0735e8",
+        "5cc9b254"
+      ],
+      "track": "Technology / Selection",
+      "question": "How can scoped selection be implemented as an adapter?"
+    },
+    {
+      "number": 37,
+      "chapter": 4,
+      "period": "Feb 2026",
+      "title": "Persisting Preferences, Not Actions",
+      "titleFa": "ذخیره تنظیمات، نه عملیات",
+      "evidence": [
+        "94201cf7"
+      ],
+      "track": "Table persistence",
+      "question": "Why must selected rows stay transient?"
+    },
+    {
+      "number": 38,
+      "chapter": 4,
+      "period": "Apr 2026",
+      "title": "Migrating an Existing ERP",
+      "titleFa": "مهاجرت معماری ERP موجود",
+      "evidence": [
+        "efb81305",
+        "54c1a68f",
+        "14ee26bf"
+      ],
+      "track": "PageShell adoption",
+      "question": "How did real consumers validate the shared contract?"
+    },
+    {
+      "number": 39,
+      "chapter": 4,
+      "period": "Apr 2026",
+      "title": "Documenting the Architecture",
+      "titleFa": "مستندسازی معماری",
+      "evidence": [
+        "875b90da"
+      ],
+      "track": "Engineering docs",
+      "question": "What should a guide teach about shared contracts?"
+    },
+    {
+      "number": 40,
+      "chapter": 5,
+      "period": "Apr–Jun 2026",
+      "title": "Forms That Understand Dependencies",
+      "titleFa": "فرم‌هایی که وابستگی‌ها را می‌فهمند",
+      "evidence": [
+        "ed910de2",
+        "e5faebc7"
+      ],
+      "track": "Cascade / Jobcard",
+      "question": "How do dependent options and defaults remain declarative?"
+    },
+    {
+      "number": 41,
+      "chapter": 5,
+      "period": "May–Jul 2026",
+      "title": "Building the Main Jobcard Module",
+      "titleFa": "ساخت ماژول کارت کار اصلی",
+      "evidence": [
+        "2f9ea861",
+        "2f402092",
+        "a9577336"
+      ],
+      "track": "Planning",
+      "question": "How do engineering references and workflows enter jobcards?"
+    },
+    {
+      "number": 42,
+      "chapter": 5,
+      "period": "Jun–Jul 2026",
+      "title": "Validation Beyond Required Fields",
+      "titleFa": "اعتبارسنجی فراتر از فیلد اجباری",
+      "evidence": [
+        "1077dab7",
+        "b35a6566",
+        "66e9a37f"
+      ],
+      "track": "Jobcard validation",
+      "question": "How did quantity constraints evolve?"
+    },
+    {
+      "number": 43,
+      "chapter": 5,
+      "period": "Jul 2026",
+      "title": "When Filters Have Business Meaning",
+      "titleFa": "وقتی فیلتر معنای تجاری دارد",
+      "evidence": [
+        "c2d03005"
+      ],
+      "track": "Semantic filters",
+      "question": "How do server presets express workflow context?"
+    },
+    {
+      "number": 44,
+      "chapter": 5,
+      "period": "Jul 2026",
+      "title": "Connecting Jobcards to Reports and Documents",
+      "titleFa": "اتصال کارت کار به اسناد و گزارش",
+      "evidence": [
+        "1671f0cc",
+        "89e4167a",
+        "c2e5d40b"
+      ],
+      "track": "Jobcard integrations",
+      "question": "How did shared adapters support planning?"
+    },
+    {
+      "number": 45,
+      "chapter": 5,
+      "period": "Aug 2026",
+      "title": "Inventory Control and Quantity Planning",
+      "titleFa": "کنترل موجودی و برنامه‌ریزی تعداد",
+      "evidence": [
+        "8d732c4e",
+        "d535a7f1",
+        "bb65b170"
+      ],
+      "track": "Inventory",
+      "question": "How do nested quantity pages reuse the shell?"
+    },
+    {
+      "number": 46,
+      "chapter": 5,
+      "period": "Aug 2026",
+      "title": "Giving Management a Different View",
+      "titleFa": "نمای متفاوت برای مدیریت",
+      "evidence": [
+        "c1e52fc4"
+      ],
+      "track": "Management dashboard",
+      "question": "What does a management-facing view need beyond CRUD?"
+    },
+    {
+      "number": 47,
+      "chapter": 5,
+      "period": "Aug 2026",
+      "title": "Tables Become Editable",
+      "titleFa": "جدول‌ها قابل ویرایش می‌شوند",
+      "evidence": [
+        "6b3fc355"
+      ],
+      "track": "EditableTable",
+      "question": "How do live editing, bulk save and cancel differ from list state?"
+    },
+    {
+      "number": 48,
+      "chapter": 5,
+      "period": "Aug 2026",
+      "title": "Scheduling Machines and Workshops",
+      "titleFa": "زمان‌بندی ماشین‌ها و کارگاه‌ها",
+      "evidence": [
+        "6b3fc355"
+      ],
+      "track": "Workshop planning",
+      "question": "How did machine scheduling exercise the editable table?"
+    }
+  ],
+  "unverifiedFuture": [
+    {
+      "title": "A dedicated PageShell for editable tables",
+      "reason": "User-confirmed direction; later commits not yet covered by reviewed history."
+    },
+    {
+      "title": "Teaching coding agents the architecture",
+      "reason": "Needs reviewed evidence and author context."
+    }
+  ]
+}
