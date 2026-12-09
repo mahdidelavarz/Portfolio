@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ArticleDetailView from "@/components/articles/ArticleDetailView";
-import { getArticleBySlug, getAlternateLanguageVersion, getArticlesByLanguage } from "@/lib/articles/repository";
+import { getArticleBySlug, getAlternateLanguageVersion, getPublishedArticles } from "@/lib/articles/repository";
 import { OG_IMAGE } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return getArticlesByLanguage("en").map((article) => ({ slug: article.slug }));
+  return getPublishedArticles("en").map((article) => ({ slug: article.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {

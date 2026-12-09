@@ -23,17 +23,17 @@ export function getPublishedArticles(language?: ArticleLanguage): Article[] {
 }
 
 export function getFeaturedArticles(language: ArticleLanguage = "en"): Article[] {
-  const localized = getArticlesByLanguage(language);
+  const localized = getPublishedArticles(language);
   const featured = localized.filter((article) => article.featured);
   return featured.length > 0 ? featured : localized.slice(0, 3);
 }
 
 export function getArticleBySlug(slug: string, language: ArticleLanguage = "en"): Article | undefined {
-  return articles.find((article) => article.slug === slug && article.language === language);
+  return articles.find((article) => article.slug === slug && article.language === language && article.status === "published");
 }
 
 export function getRelatedArticles(article: Article, limit = 2): Article[] {
-  return getArticlesByLanguage(article.language)
+  return getPublishedArticles(article.language)
     .filter((candidate) => candidate.slug !== article.slug)
     .map((candidate) => ({
       article: candidate,
@@ -47,7 +47,7 @@ export function getRelatedArticles(article: Article, limit = 2): Article[] {
 }
 
 export function getAdjacentArticles(article: Article) {
-  const ordered = getArticlesByLanguage(article.language);
+  const ordered = getPublishedArticles(article.language);
   const index = ordered.findIndex((candidate) => candidate.slug === article.slug);
 
   return {

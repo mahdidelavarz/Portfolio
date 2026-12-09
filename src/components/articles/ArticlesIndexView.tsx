@@ -2,13 +2,13 @@ import ArticleCard from "./ArticleCard";
 import ArticlesShell from "./ArticlesShell";
 import SeriesTimeline from "./SeriesTimeline";
 import { getArticleMessages } from "@/lib/articles/locale";
-import { getArticlesByLanguage } from "@/lib/articles/repository";
+import { getPublishedArticles } from "@/lib/articles/repository";
 import type { ArticleLanguage } from "@/lib/articles/types";
 
 export default function ArticlesIndexView({ language }: { language: ArticleLanguage }) {
   const messages = getArticleMessages(language);
   // Episodes are listed on the series timeline instead of the grid.
-  const articles = getArticlesByLanguage(language).filter((article) => !article.episode);
+  const articles = getPublishedArticles(language).filter((article) => !article.episode);
   const publishedCount = articles.filter((article) => article.status === "published").length;
 
   return (

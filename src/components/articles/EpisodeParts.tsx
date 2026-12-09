@@ -11,7 +11,7 @@ export function EpisodeBadge({ article }: { article: Article }) {
   return (
     <span className="rounded-full border border-violet-400/25 bg-violet-400/10 px-3 py-1 text-violet-300">
       {messages.episode} {article.episode.number.toLocaleString(locale)}{" "}
-      {messages.of} {seriesPlan[article.language].length.toLocaleString(locale)}
+
     </span>
   );
 }
