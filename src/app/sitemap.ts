@@ -68,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.6,
     },
+    { url: `${BASE_URL}/challenges/enterprise`, changeFrequency: "monthly", priority: 0.8 },
     ...challengeRoutes,
     ...articleRoutes,
   ];

@@ -39,13 +39,20 @@ export default function ChallengesHubPage() {
           </span>
         </h1>
         <p className="text-base leading-8 text-slate-400 sm:text-lg">
-          چالش‌ها حالا دو شکل دارند: آزمایشگاهی که در آن مشکل‌های واقعی پرفورمنس را در یک اپ زنده حل می‌کنی، و سؤال‌های کوتاه برای محک زدن دانش JavaScript و React.
+          آزمایشگاه پرفورمنس، نمونه‌های تعاملی معماری نرم‌افزار سازمانی و سؤال‌های کوتاه برای محک زدن دانش JavaScript و React.
         </p>
       </header>
 
       <LabFeature tickets={getLabShowcase()} totalTickets={lab.total} />
 
       <LabSteps />
+
+      <section className="mt-12 rounded-2xl border border-slate-700/60 bg-slate-900/50 p-5 sm:p-7" aria-labelledby="enterprise-lab-title">
+        <p className="text-xs font-semibold text-cyan-400">Enterprise Lab · نمونه‌های تعاملی</p>
+        <h2 id="enterprise-lab-title" className="mt-2 text-xl font-bold text-white">معماری فرانت‌اند سازمانی</h2>
+        <p className="mt-3 text-sm leading-7 text-slate-400">جداسازی وضعیت جدول‌ها، سیاست گردش کار و ویرایش گروهی برنامه تولید را با داده‌های ساختگی آزمایش کنید. این بخش به زبان انگلیسی است.</p>
+        <Link href="/challenges/enterprise" className="mt-5 inline-block rounded-lg border border-cyan-400/40 px-4 py-2 text-sm font-semibold text-cyan-300 hover:bg-cyan-950">ورود به Enterprise Lab ←</Link>
+      </section>
 
       <section aria-labelledby="quiz-title" className="mb-8 mt-16 sm:mt-20">
         <Link

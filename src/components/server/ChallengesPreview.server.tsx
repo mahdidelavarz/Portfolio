@@ -27,7 +27,7 @@ export default function ChallengesPreview() {
             className="mb-4 text-4xl font-bold sm:text-5xl lg:text-6xl"
           >
             <span className="bg-gradient-to-r from-white via-sky-500 to-white bg-clip-text text-transparent">
-              Performance Lab
+              Frontend Lab
             </span>
           </h2>
         </header>
@@ -35,8 +35,7 @@ export default function ChallengesPreview() {
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-10">
           <div className="text-center">
             <p className="mb-8 text-lg leading-8 text-slate-300 md:text-xl md:leading-9">
-              A simulated online store with real performance tickets: you find
-              what makes it slow, change the code, and watch the numbers drop.
+              A simulated online store with performance tickets, plus interactive enterprise architecture demos inspired by real ERP development.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-4">
@@ -54,6 +53,7 @@ export default function ChallengesPreview() {
                   </span>
                 </span>
               </Link>
+              <Link href="/challenges/enterprise" className="rounded-xl border border-cyan-400/40 px-6 py-3 text-sm font-semibold text-cyan-300 hover:bg-cyan-950">Enterprise Lab</Link>
               <Link
                 href="/challenges/quiz"
                 className="text-sm text-slate-400 underline-offset-4 transition hover:text-cyan-300 hover:underline"
