@@ -11,7 +11,7 @@ import {
   MingcuteToolLine,
 } from "@/icons/icons";
 
-type StackKey = "core" | "state" | "architecture" | "supporting" | "tools";
+type StackKey = "core" | "state" | "architecture" | "supporting" | "testing" | "tools";
 
 type Skill = {
   name: string;
@@ -93,6 +93,21 @@ const SKILL_STACKS: SkillStackMap = {
       { name: "PostgreSQL", icon: "logos:postgresql" },
       { name: "SQL Server", icon: "simple-icons:microsoftsqlserver" },
       { name: "REST APIs", icon: "mdi:api" },
+    ],
+  },
+  testing: {
+    title: "Testing & Quality Engineering",
+    icon: MingcuteCodeLine,
+    color: "from-amber-500 to-orange-600",
+    skills: [
+      { name: "Vitest", icon: "logos:vitest" },
+      { name: "React Testing Library", icon: "logos:testing-library" },
+      { name: "Playwright", icon: "logos:playwright" },
+      { name: "Unit Testing", icon: "mdi:test-tube", iconColor: "#38bdf8" },
+      { name: "Component Testing", icon: "mdi:puzzle-check-outline", iconColor: "#a78bfa" },
+      { name: "Integration Testing", icon: "mdi:connection", iconColor: "#fbbf24" },
+      { name: "End-to-End Testing", icon: "mdi:check-all", iconColor: "#34d399" },
+      { name: "Regression Testing", icon: "mdi:history", iconColor: "#fb7185" },
     ],
   },
   tools: {
