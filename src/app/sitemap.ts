@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: article.language === "fa"
         ? `${BASE_URL}/fa/articles/${article.slug}`
         : `${BASE_URL}/articles/${article.slug}`,
-      lastModified: new Date(article.publishedAt!),
+      lastModified: new Date(article.updatedAt ?? article.publishedAt!),
       changeFrequency: "monthly",
       priority: 0.7,
     }),
