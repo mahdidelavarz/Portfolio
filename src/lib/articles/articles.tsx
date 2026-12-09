@@ -260,6 +260,29 @@ const pageArchitectureArticleEn = (
       probably time to move that rule back to the domain—or introduce a small,
       explicit adapter instead.
     </p>
+
+    <h2>Measured adoption and the boundary of the result</h2>
+    <p>
+      PageShell is used by 57 of the ERP&apos;s 80 pages and reduced code size
+      by 60%. These are measurements of the shared page architecture, not a
+      claim that the whole ERP became 60% smaller or that runtime performance
+      improved by the same amount. Adoption also does not imply that I authored
+      every consuming domain.
+    </p>
+    <p>
+      Later integrations included Inventory Control and its nested quantity
+      management page, as well as view-only attachment adapters for referenced
+      records. These consumers reinforce the original design: shared
+      orchestration can carry a domain&apos;s policies without owning them.
+    </p>
+    <h2>Regression checks for the composition boundary</h2>
+    <ul>
+      <li>A read-only definition must not expose mutation actions through either table mode.</li>
+      <li>Changing a parent route must scope queries and defaults to the new parent.</li>
+      <li>Disabling editing must not accidentally disable unrelated allowed actions.</li>
+      <li>Feature enablement must preserve hook order and explicit configuration.</li>
+    </ul>
+    <p>These are proposed contract tests, not a report of an executed test suite.</p>
   </>
 );
 
