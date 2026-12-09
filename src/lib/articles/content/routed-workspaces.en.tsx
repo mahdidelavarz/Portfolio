@@ -208,6 +208,25 @@ export const routedWorkspacesArticleEn = (
       layer becomes useful—but only if the URL, active tab, and persisted state
       continue to describe the same place.
     </p>
+
+    <h2>A practical workspace contract to test</h2>
+    <p>
+      I would separate durable preferences from transient interaction state.
+      Restoring a route and its filters is useful; restoring a stale selection
+      that can trigger a bulk mutation is not. Later table-store work explicitly
+      excluded selected rows from client-side persistence.
+    </p>
+    <ul>
+      <li>Opening the same path twice activates one workspace instead of duplicating it.</li>
+      <li>Opening another temporary destination preserves pinned workspaces.</li>
+      <li>Closing an inactive tab targets that tab&apos;s storage key, not the active route.</li>
+      <li>Successful login resets the open-tab set; other session boundaries need explicit tests.</li>
+    </ul>
+    <p>
+      These are regression scenarios I would use to validate the navigation
+      contract. They are not assertions that every historical implementation
+      passed them.
+    </p>
   </>
 );
 
