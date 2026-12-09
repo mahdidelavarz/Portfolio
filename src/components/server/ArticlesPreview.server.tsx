@@ -1,12 +1,12 @@
 import Link from "next/link";
 import ArticleCard from "@/components/articles/ArticleCard";
-import { getArticlesByLanguage, getFeaturedArticles } from "@/lib/articles/repository";
+import { getPublishedArticles, getFeaturedArticles } from "@/lib/articles/repository";
 
 export default function ArticlesPreview() {
   const featured = getFeaturedArticles();
   const featuredArticles = [
     ...featured,
-    ...getArticlesByLanguage("en").filter(
+    ...getPublishedArticles("en").filter(
       (article) => !featured.some((candidate) => candidate.slug === article.slug),
     ),
   ].slice(0, 3);
@@ -21,10 +21,10 @@ export default function ArticlesPreview() {
           <div className="h-px w-12 bg-gradient-to-r from-cyan-500 to-transparent sm:w-20" />
         </div>
         <h2 className="mb-5 text-4xl font-bold sm:text-5xl lg:text-6xl">
-          <span className="bg-gradient-to-r from-white via-sky-400 to-white bg-clip-text text-transparent">Engineering, explained</span>
+          <span className="bg-gradient-to-r from-white via-sky-400 to-white bg-clip-text text-transparent">Engineering Journal</span>
         </h2>
         <p className="mx-auto max-w-3xl text-base leading-8 text-slate-400 sm:text-lg">
-          Technical notes and case studies about frontend architecture, product decisions, and the lessons behind complex interfaces.
+          Follow the development of a manufacturing ERP, from its first components to shared architecture, business workflows and production planning.
         </p>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
