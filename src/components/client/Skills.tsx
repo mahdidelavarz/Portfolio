@@ -8,10 +8,9 @@ import {
   MingcuteGroupLine,
   MingcuteRocketLine,
   MingcuteServerLine,
-  MingcuteToolLine,
 } from "@/icons/icons";
 
-type StackKey = "core" | "state" | "architecture" | "supporting" | "testing" | "tools";
+type StackKey = "core" | "state" | "architecture" | "supporting" | "testing" | "security";
 
 type Skill = {
   name: string;
@@ -27,6 +26,15 @@ type SkillStack = {
 };
 
 type SkillStackMap = Record<StackKey, SkillStack>;
+
+function SecurityIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M12 3 4 6v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-3Z" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>
+  );
+}
 
 const SKILL_STACKS: SkillStackMap = {
   core: {
@@ -81,7 +89,7 @@ const SKILL_STACKS: SkillStackMap = {
     ],
   },
   supporting: {
-    title: "Backend & Integration",
+    title: "Backend, Integration & Tools",
     icon: MingcuteRocketLine,
     color: "from-purple-500 to-pink-600",
     skills: [
@@ -93,6 +101,12 @@ const SKILL_STACKS: SkillStackMap = {
       { name: "PostgreSQL", icon: "logos:postgresql" },
       { name: "SQL Server", icon: "simple-icons:microsoftsqlserver" },
       { name: "REST APIs", icon: "mdi:api" },
+      { name: "Git / GitHub", icon: "logos:git-icon" },
+      { name: "Vite", icon: "logos:vitejs" },
+      { name: "Docker / Compose", icon: "logos:docker-icon" },
+      { name: "Azure", icon: "logos:microsoft-azure" },
+      { name: "CI/CD", icon: "simple-icons:githubactions" },
+      { name: "Stimulsoft Report", icon: "mdi:file-chart-outline" },
     ],
   },
   testing: {
@@ -110,19 +124,19 @@ const SKILL_STACKS: SkillStackMap = {
       { name: "Regression Testing", icon: "mdi:history", iconColor: "#fb7185" },
     ],
   },
-  tools: {
-    title: "Engineering Tooling",
-    icon: MingcuteToolLine,
-    color: "from-emerald-500 to-teal-600",
+  security: {
+    title: "Web Application Security (OWASP)",
+    icon: SecurityIcon,
+    color: "from-rose-500 to-red-600",
     skills: [
-      { name: "Git / GitHub", icon: "logos:git-icon" },
-      { name: "Vite", icon: "logos:vitejs" },
-      { name: "Docker / Compose", icon: "logos:docker-icon" },
-      { name: "Azure", icon: "logos:microsoft-azure" },
-      { name: "CI/CD", icon: "simple-icons:githubactions" },
-      { name: "Stimulsoft Report", icon: "mdi:file-chart-outline" },
-      { name: "Claude Code / Codex", icon: "mdi:robot-outline" },
-      { name: "Agent skills & MCP", icon: "mdi:connection" },
+      { name: "OWASP Top 10 Awareness", icon: "mdi:shield-alert-outline", iconColor: "#fb7185" },
+      { name: "Authentication & Session Management", icon: "mdi:account-key-outline", iconColor: "#38bdf8" },
+      { name: "Role-Based Access Control", icon: "mdi:shield-account-outline", iconColor: "#a78bfa" },
+      { name: "XSS Prevention", icon: "mdi:shield-code-outline", iconColor: "#fbbf24" },
+      { name: "CSRF Protection", icon: "mdi:shield-lock-outline", iconColor: "#34d399" },
+      { name: "SQL Injection Prevention", icon: "mdi:database-lock-outline", iconColor: "#60a5fa" },
+      { name: "Secure API Integration", icon: "mdi:lock-outline", iconColor: "#2dd4bf" },
+      { name: "Input Validation", icon: "mdi:check-decagram-outline", iconColor: "#c084fc" },
     ],
   },
 };
@@ -168,7 +182,7 @@ export default function Skills() {
         <SectionHeader
           eyebrow="Skills"
           title="Engineering Skills"
-          subtitle="Frontend specialization backed by enterprise architecture, application integration, and engineering tooling."
+          subtitle="Frontend specialization backed by enterprise architecture, application integration, testing, and secure development."
         />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {STACK_KEYS.map((key) => (
