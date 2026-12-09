@@ -19,9 +19,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: article.title,
     description: article.summary,
+    keywords: [...new Set([...article.tags, ...(alternate?.tags ?? []), "Enterprise ERP", "Frontend Engineering", "Mahdi Delavar", "مهدی دلاور", "معماری فرانت‌اند", "نرم‌افزار سازمانی"])],
     alternates: { canonical, languages: { en: canonical, ...(alternate ? { fa: `https://mahdidelavar.ir/fa/articles/${alternate.slug}` } : {}) } },
     robots: article.status === "published" ? undefined : { index: false, follow: true },
-    openGraph: { images: [OG_IMAGE], title: article.title, description: article.summary, url: canonical, locale: "en_US", alternateLocale: alternate ? ["fa_IR"] : undefined, type: "article", publishedTime: article.publishedAt ?? undefined, tags: article.tags },
+    openGraph: { images: [OG_IMAGE], title: article.title, description: article.summary, url: canonical, locale: "en_US", alternateLocale: alternate ? ["fa_IR"] : undefined, type: "article", publishedTime: article.publishedAt ?? undefined, modifiedTime: article.updatedAt, tags: article.tags },
   };
 }
 
